@@ -1,5 +1,5 @@
 # netflix-clone-wp
-A Netflix Clone made with Wordpress
+A custom Wordpress theme based on Netflix
 
 <img width="1864" height="888" alt="resim" src="https://github.com/user-attachments/assets/0f581a5f-7085-45a3-a735-856368a8382c" />
 
